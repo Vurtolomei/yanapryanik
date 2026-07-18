@@ -1,0 +1,14 @@
+metric,value,group,label
+followers,12500,total,Подписчики
+avg_reach,8200,total,Средний охват
+er,7.3,total,Вовлечённость (ER)
+gender_women,68,gender,Женщины
+gender_men,32,gender,Мужчины
+age_18_24,25,age,18–24
+age_25_34,45,age,25–34
+age_35_44,20,age,35–44
+age_45_plus,10,age,45+
+loc_moscow,40,location,Москва
+loc_spb,25,location,Санкт-Петербург
+loc_ekb,15,location,Екатеринбург
+loc_other,20,location,Другие города
