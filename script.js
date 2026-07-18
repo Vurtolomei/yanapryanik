@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     },
     error: function(err) {
-      console.error('Ошибка загрузки stats.csv:', err);
+      console.error('Ошибка загрузк stats.csv:', err);
       // Можно вывести сообщение на страницу, если статистика не загрузилась
       document.body.innerHTML += `
         <div style="position:fixed;top:0;left:0;right:0;padding:1rem;background:#ffebee;color:#c62828;text-align:center;z-index:9999;">
